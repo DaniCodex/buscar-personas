@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Búsqueda de Persona</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Consulta de DNI</h1>
+        <p>Ingresa el número de documento para buscar.</p>
+
+        <div class="search-group">
+            <input type="text" placeholder="Ej: 72345678" maxlength="8" id="dni">
+            <button id="btnBuscar">Buscar</button>
+        </div>
+
+        <div class="result-container">
+            <div class="result-item">
+                <span class="label">DNI</span>
+                <span class="value" id="res-dni"></span>
+            </div>
+            
+            <div class="result-item">
+                <span class="label">Nombres</span>
+                <span class="value" id="res-nombre">-</span>
+            </div>
+
+            <div class="result-item">
+                <span class="label">Apellidos</span>
+                <span class="value" id="res-apellido">-</span>
+            </div>
+
+            <div class="result-item">
+                <span class="label">CUI</span>
+                <span class="value" id="res-cui"></span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
